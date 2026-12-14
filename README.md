@@ -1,6 +1,6 @@
 # App de escalas
 
-Monta escalas de trabalho por setor com **otimização** (Google OR-Tools, CP-SAT), usando os mesmos conceitos do notebook `../simulacao_escala.ipynb`.
+Monta escalas de trabalho por setor com **otimização** (Google OR-Tools, CP-SAT).
 
 ## Como abrir
 
