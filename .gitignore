@@ -1,0 +1,15 @@
+# Ambiente Python do app (recriado a partir do requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Banco de dados local: contém os funcionários e as escalas (dados pessoais)
+dados/
+*.db
+
+# Arquivos gerados pelo app
+*.xlsx
+*.csv
+
+# Segredos do Streamlit (se um dia houver)
+.streamlit/secrets.toml
